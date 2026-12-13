@@ -1437,11 +1437,8 @@ private fun FootballMatchCentreTabs(
         }
     }
 }
-// Bitmap extension used by TeamLogo in Part 8
-private fun android.graphics.Bitmap.asImageBitmap():
-    androidx.compose.ui.graphics.ImageBitmap {
-    return androidx.compose.ui.graphics.asImageBitmap(this)
-}
+// Bitmap helper removed.
+// TeamLogo uses Android ImageView directly.
 
 @Composable
 private fun CentrePage(
